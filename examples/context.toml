@@ -1,0 +1,7 @@
+task = "完善导出命令。验收条件：中文文件名正常导出，现有格式不变。"
+architecture = "命令入口在 cli.py，导出逻辑集中在 export.py。"
+decisions = "沿用现有 CSV 列顺序。参考 docs/export.md。"
+tests = "示例记录：python -m unittest 共 8 项通过。证据位置由原任务记录提供。"
+issues = "大文件的内存占用尚待测试。"
+risks = "使用合成数据验证，不上传本地日志。"
+next_steps = "先阅读 docs/export.md，再复跑导出测试并验证大文件用例。"

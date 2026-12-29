@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentbridge"
+version = "0.1.0"
+description = "Offline Git project handoffs for Codex, Claude Code and other agents"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+agentbridge = "agentbridge.__main__:main"
+
+[tool.setuptools]
+packages = ["agentbridge"]

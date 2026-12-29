@@ -1,0 +1,10 @@
+/HANDOFF.md
+/.agentbridge/
+*.py[cod]
+__pycache__/
+*.egg-info/
+.venv/
+build/
+dist/
+.env
+.env.*
