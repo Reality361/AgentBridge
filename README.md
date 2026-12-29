@@ -19,6 +19,13 @@ flowchart LR
     class document artifact
 ```
 
+## Agent Skill
+
+[`context-handoff`](.agents/skills/context-handoff/SKILL.md) 把生成、校验和接手流程提供给支持 Agent Skills 的工具。Skill 调用 AgentBridge CLI，请先准备 Python 3.11+ 和 Git，并按下文安装 CLI，或保留一份 AgentBridge 源码。
+
+- **Codex** 在 AgentBridge 仓库中打开新会话即可发现 Skill。用于其他项目时，将整个 `context-handoff` 目录复制到目标项目的 `.agents/skills/`。可输入 `$context-handoff 为当前项目生成一份交给 Claude Code 的交接文档`。
+- **Claude Code** 将同一个 `context-handoff` 目录复制到目标项目的 `.claude/skills/`，然后输入 `/context-handoff`，或直接描述要生成、校验或接手的交接任务。
+
 ## 运行
 
 在源码目录可以直接用 `python -m agentbridge`。带 `--repo` 可处理其他仓库，也可以指向其子目录。Windows PowerShell 5.1 示例：
